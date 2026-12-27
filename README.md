@@ -76,12 +76,16 @@ The fine-tuned classification model is hosted separately on Hugging Face.
 
 The backend uses `huggingface_hub` to download the model and its configuration files during initialization.
 
+## Evaluation
+
+The model achieved a **0.715 macro F1-score** on a held-out test split of 140 samples from a 1,394-sample dataset. The dataset was primarily LLM-generated and contained no uploaded real-world requirements in this training run. These preliminary results should not be interpreted as real-world SRS performance or accuracy.
+
+See [evaluation/metrics.md](evaluation/metrics.md) for per-category precision, recall, F1-scores, and evaluation limitations.
+
 ## Screenshots
 
 <img width="2936" height="1428" alt="image" src="https://github.com/user-attachments/assets/d74a12dd-967b-4256-abcb-ce22f04646fc" />
 <img width="2932" height="1434" alt="image" src="https://github.com/user-attachments/assets/bf122b43-8c9d-4216-8946-8b75949368ea" />
-
-
 
 ## Local Setup
 
@@ -145,7 +149,7 @@ Open the local Vite URL displayed in the terminal.
 
 ## Future Improvements
 
-- Evaluate classification performance using precision, recall, and F1-score.
+- Evaluate on manually reviewed, real-world SRS requirements.
 - Improve model generalization across different SRS datasets.
 - Support batch document analysis.
 - Explore additional requirement quality detection techniques.
